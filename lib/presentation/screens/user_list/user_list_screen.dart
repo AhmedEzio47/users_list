@@ -2,13 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:users_app/core/injection.dart';
 import 'package:users_app/presentation/common/status.dart';
-import 'package:users_app/presentation/screens/user_detail_screen.dart';
+import 'package:users_app/presentation/screens/user_details/user_detail_screen.dart';
 import 'package:users_app/presentation/widgets/base_bloc_consumer.dart';
 import 'package:users_app/presentation/widgets/error_state.dart';
 import 'package:users_app/presentation/widgets/user_card.dart';
 
-import 'blocs/user_details/user_details_bloc.dart';
-import 'blocs/user_list/user_list_bloc.dart';
+import '../user_details/bloc/user_details_bloc.dart';
+import 'bloc/user_list_bloc.dart';
 
 class UserListScreen extends StatefulWidget {
   const UserListScreen({super.key});

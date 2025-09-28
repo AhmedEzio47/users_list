@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:users_app/presentation/app_theme.dart';
-import 'package:users_app/presentation/screens/user_list_screen.dart';
+import 'package:users_app/presentation/screens/user_list/user_list_screen.dart';
 
 import 'core/injection.dart';
 

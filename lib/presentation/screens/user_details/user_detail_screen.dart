@@ -6,7 +6,7 @@ import 'package:users_app/presentation/widgets/base_bloc_consumer.dart';
 import 'package:users_app/presentation/widgets/error_state.dart';
 import 'package:users_app/presentation/widgets/user_avatar.dart';
 
-import 'blocs/user_details/user_details_bloc.dart';
+import 'bloc/user_details_bloc.dart';
 
 class UserDetailScreen extends StatelessWidget with AvatarColor {
   const UserDetailScreen({super.key, required this.userId});

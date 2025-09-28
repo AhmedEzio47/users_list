@@ -2,8 +2,8 @@ import 'package:flutter_common_package/networking/client/network_manager.dart';
 import 'package:flutter_common_package/networking/client/networking_models/config_models/global_network_config.dart';
 import 'package:get_it/get_it.dart';
 import 'package:users_app/data/repositories/user_repository.dart';
-import 'package:users_app/presentation/screens/blocs/user_details/user_details_bloc.dart';
-import 'package:users_app/presentation/screens/blocs/user_list/user_list_bloc.dart';
+import 'package:users_app/presentation/screens/user_details/bloc/user_details_bloc.dart';
+import 'package:users_app/presentation/screens/user_list/bloc/user_list_bloc.dart';
 
 final GetIt getIt = GetIt.instance;
 
