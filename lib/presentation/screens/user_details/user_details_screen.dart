@@ -8,8 +8,8 @@ import 'package:users_app/presentation/widgets/user_avatar.dart';
 
 import 'bloc/user_details_bloc.dart';
 
-class UserDetailScreen extends StatelessWidget with AvatarColor {
-  const UserDetailScreen({super.key, required this.userId});
+class UserDetailsScreen extends StatelessWidget with AvatarColor {
+  const UserDetailsScreen({super.key, required this.userId});
 
   final int userId;
 
