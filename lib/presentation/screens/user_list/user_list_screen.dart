@@ -3,9 +3,10 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:users_app/core/injection.dart';
 import 'package:users_app/presentation/common/status.dart';
 import 'package:users_app/presentation/screens/user_details/user_details_screen.dart';
+import 'package:users_app/presentation/screens/user_list/widgets/user_card.dart';
 import 'package:users_app/presentation/widgets/base_bloc_consumer.dart';
 import 'package:users_app/presentation/widgets/error_state.dart';
-import 'package:users_app/presentation/widgets/user_card.dart';
+import 'package:users_app/presentation/widgets/loading_state.dart';
 
 import '../user_details/bloc/user_details_bloc.dart';
 import 'bloc/user_list_bloc.dart';
@@ -63,7 +64,7 @@ class _UserListScreenState extends State<UserListScreen> {
             }
 
             return BaseBlocConsumer<UserListBloc, UserListState>(
-              onLoading: (context, state) => _LoadingState(),
+              onLoading: (context, state) => LoadingState(),
               onFailure: (context, state) => ErrorState(
                 message:
                     state.failure?.getLocalizedMessage(context) ??
@@ -189,47 +190,6 @@ class _UserListScreenState extends State<UserListScreen> {
           borderRadius: BorderRadius.only(
             topLeft: Radius.circular(24),
             topRight: Radius.circular(24),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _LoadingState extends StatelessWidget {
-  const _LoadingState();
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.all(20),
-      child: Center(
-        child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-          decoration: BoxDecoration(
-            color: const Color(0xFF6366F1).withValues(alpha: 0.1),
-            borderRadius: BorderRadius.circular(20),
-          ),
-          child: const Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              SizedBox(
-                width: 20,
-                height: 20,
-                child: CircularProgressIndicator(
-                  strokeWidth: 2,
-                  valueColor: AlwaysStoppedAnimation<Color>(Color(0xFF6366F1)),
-                ),
-              ),
-              SizedBox(width: 12),
-              Text(
-                'Loading more users...',
-                style: TextStyle(
-                  color: Color(0xFF6366F1),
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
-            ],
           ),
         ),
       ),
